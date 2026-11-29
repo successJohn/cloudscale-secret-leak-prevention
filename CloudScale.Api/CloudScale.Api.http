@@ -1,0 +1,6 @@
+@CloudScale.Api_HostAddress = http://localhost:5262
+
+GET {{CloudScale.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
